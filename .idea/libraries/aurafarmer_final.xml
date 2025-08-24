@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="aurafarmer_final">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/aurafarmer_final/out/artifacts/aurafarmer_final_jar/aurafarmer_final.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
